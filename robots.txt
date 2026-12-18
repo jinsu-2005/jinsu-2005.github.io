@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jinsu-2005.github.io/NetSpeedDash/sitemap.xml
+Sitemap: https://jinsu-2005.github.io/sitemap.xml
