@@ -3,62 +3,171 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jinsu J (@jinsu-2005) — Projects &amp; NetSpeedDash</title>
-  <meta name="description" content="Official GitHub Pages hub for Jinsu J (@jinsu-2005), creator of NetSpeedDash — a free open-source Windows 11 taskbar and floating network speed monitor.">
+  <title>Jinsu J (@jinsu-2005) — Official Apps: NetSpeedDash &amp; BGAV Rec</title>
+  <meta name="description" content="Official apps by Jinsu J (@jinsu-2005): NetSpeedDash for Windows 11 and BGAV Rec — free offline background audio &amp; video recorder for Android.">
   <meta name="robots" content="index, follow">
   <meta name="msvalidate.01" content="C0C83BB1A801EC308E7BB8ED255F7F61">
   <meta name="color-scheme" content="dark light">
   <link rel="canonical" href="https://jinsu-2005.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jinsu-2005.github.io/">
+  <meta property="og:title" content="Jinsu J (@jinsu-2005) — NetSpeedDash &amp; BGAV Rec">
+  <meta property="og:description" content="Free, open-source apps by Jinsu J: NetSpeedDash for Windows 11 and BGAV Rec offline background recorder for Android.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://jinsu-2005.github.io/",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Jinsu J",
+      "alternateName": "jinsu-2005",
+      "url": "https://github.com/jinsu-2005"
+    },
+    "hasPart": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "NetSpeedDash",
+        "operatingSystem": "Windows 11",
+        "applicationCategory": "UtilitiesApplication",
+        "url": "https://jinsu-2005.github.io/NetSpeedDash/",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "BGAV: Background Video Recorder (BGAV Rec)",
+        "operatingSystem": "Android 10+",
+        "applicationCategory": "MultimediaApplication",
+        "url": "https://jinsu-2005.github.io/BGAV-Background-Video-Audio-Recorder/",
+        "downloadUrl": "https://github.com/jinsu-2005/BGAV-Background-Video-Audio-Recorder/releases/download/v2.0/BGAV-Rec-v2.0-github.apk",
+        "softwareVersion": "2.0",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #f4f7fb;
       --card: #ffffff;
       --border: rgba(15, 23, 42, 0.10);
+      --border-hover: rgba(15, 23, 42, 0.22);
       --text: #0f172a;
       --muted: #475569;
       --accent: #0067c0;
       --accent-ink: #ffffff;
+      --bgav-accent: #0f766e;
+      --bgav-ink: #ffffff;
+      --pill-bg: rgba(15, 23, 42, 0.06);
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0b101b;
         --card: #131a29;
         --border: rgba(255, 255, 255, 0.10);
+        --border-hover: rgba(255, 255, 255, 0.22);
         --text: #f8fafc;
         --muted: #cbd5e1;
         --accent: #38bdf8;
         --accent-ink: #08101c;
+        --bgav-accent: #2dd4bf;
+        --bgav-ink: #061816;
+        --pill-bg: rgba(255, 255, 255, 0.08);
+        --shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
       }
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 20px;
       font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
     }
-    main {
-      max-width: 560px;
+    .shell {
+      max-width: 960px;
       width: 100%;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 36px 32px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
     }
     .eyebrow {
       font-size: 0.82rem;
       font-weight: 700;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
       color: var(--accent);
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
-    h1 { font-size: 1.85rem; font-weight: 800; margin-bottom: 10px; }
-    p { color: var(--muted); font-size: 0.96rem; margin-bottom: 22px; }
+    h1 {
+      font-size: clamp(1.75rem, 3vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 560px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    article.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 26px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    article.card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-hover);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--pill-bg);
+      color: var(--text);
+    }
+    h2 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+    article.card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 22px;
+      flex: 1;
+    }
     .links {
       display: flex;
       flex-wrap: wrap;
@@ -67,34 +176,87 @@
     a.btn {
       display: inline-flex;
       align-items: center;
-      padding: 10px 18px;
+      padding: 9px 16px;
       border-radius: 999px;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 600;
       text-decoration: none;
       border: 1px solid var(--border);
       color: var(--text);
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+    a.btn:hover {
+      border-color: var(--border-hover);
+      opacity: 0.92;
     }
     a.btn-primary {
       background: var(--accent);
       border-color: transparent;
       color: var(--accent-ink);
     }
+    a.btn-bgav {
+      background: var(--bgav-accent);
+      border-color: transparent;
+      color: var(--bgav-ink);
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer a {
+      color: inherit;
+      text-underline-offset: 3px;
+    }
   </style>
 </head>
 <body>
-  <main>
-    <div class="eyebrow">Jinsu J &middot; @jinsu-2005</div>
-    <h1>NetSpeedDash for Windows 11</h1>
-    <p>
-      Free, open-source Windows 11 taskbar and floating network speed monitor (&lt;3 MB RAM, 0% idle GPU) with 100% local Wi-Fi and per-app data usage tracking, built-in speed test, 16 themes, and 18 offline languages.
-    </p>
-    <div class="links">
-      <a class="btn btn-primary" href="https://jinsu-2005.github.io/NetSpeedDash/">Visit NetSpeedDash Website</a>
-      <a class="btn" href="https://apps.microsoft.com/detail/9NQ01VDRCK4G" target="_blank" rel="noopener">Microsoft Store</a>
-      <a class="btn" href="https://github.com/jinsu-2005/NetSpeedDash" target="_blank" rel="noopener">GitHub Repo</a>
+  <div class="shell">
+    <header>
+      <div>
+        <div class="eyebrow">Jinsu J &middot; @jinsu-2005</div>
+        <h1>Official Apps</h1>
+        <p class="subtitle">Free, open-source apps built for speed, offline privacy, and zero ads.</p>
+      </div>
       <a class="btn" href="https://github.com/jinsu-2005" target="_blank" rel="noopener">GitHub Profile</a>
-    </div>
-  </main>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <div class="card-top">
+          <h2>BGAV Rec</h2>
+          <span class="badge">Android 10+</span>
+        </div>
+        <p>
+          Free offline background audio &amp; video recorder for Android. Works with the screen off, saves directly to your phone storage, includes a quick floating dial, zero ads, and zero internet access.
+        </p>
+        <div class="links">
+          <a class="btn btn-bgav" href="https://jinsu-2005.github.io/BGAV-Background-Video-Audio-Recorder/">Visit Website</a>
+          <a class="btn" href="https://github.com/jinsu-2005/BGAV-Background-Video-Audio-Recorder/releases/download/v2.0/BGAV-Rec-v2.0-github.apk">Download APK (v2.0)</a>
+          <a class="btn" href="https://github.com/jinsu-2005/BGAV-Background-Video-Audio-Recorder" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h2>NetSpeedDash</h2>
+          <span class="badge">Windows 11</span>
+        </div>
+        <p>
+          Free, open-source Windows 11 taskbar and floating network speed monitor (&lt;3 MB RAM, 0% idle GPU) with 100% local Wi-Fi and per-app data usage tracking, built-in speed test, 16 themes, and 18 offline languages.
+        </p>
+        <div class="links">
+          <a class="btn btn-primary" href="https://jinsu-2005.github.io/NetSpeedDash/">Visit Website</a>
+          <a class="btn" href="https://apps.microsoft.com/detail/9NQ01VDRCK4G" target="_blank" rel="noopener">Microsoft Store</a>
+          <a class="btn" href="https://github.com/jinsu-2005/NetSpeedDash" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      Built by <a href="https://github.com/jinsu-2005" target="_blank" rel="noopener">Jinsu J (@jinsu-2005)</a>
+    </footer>
+  </div>
 </body>
 </html>
